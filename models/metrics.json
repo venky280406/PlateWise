@@ -1,0 +1,26 @@
+{
+  "wape_item_ml": 9.986287851794346,
+  "wape_item_base": 42.2654919128826,
+  "wape_daily_ml": 6.992837477064439,
+  "wape_daily_base": 31.245764108951697,
+  "policies": {
+    "current_practice": {
+      "waste_units": 19506.0,
+      "waste_rupees": 344267.295,
+      "short_units": 0.0,
+      "lost_sales_rupees": 0.0
+    },
+    "baseline_plus_10pct": {
+      "waste_units": 28825.300000000003,
+      "waste_rupees": 479378.81350000016,
+      "short_units": 20364.1,
+      "lost_sales_rupees": 777487.8
+    },
+    "ml_plus_buffer": {
+      "waste_units": 11698.0,
+      "waste_rupees": 201741.685,
+      "short_units": 1528.0,
+      "lost_sales_rupees": 67690.0
+    }
+  }
+}

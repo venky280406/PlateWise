@@ -1,0 +1,8 @@
+pandas
+numpy
+scikit-learn>=1.4
+joblib
+streamlit>=1.36,<1.50
+plotly
+requests
+pillow

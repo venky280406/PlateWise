@@ -1,0 +1,13 @@
+[theme]
+base = "light"
+primaryColor = "#BE744E"            # dull orange (from the logo hand and branch)
+backgroundColor = "#F7F5E9"         # logo cream
+secondaryBackgroundColor = "#EFEDDA"
+textColor = "#2B2B24"
+font = "sans serif"
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false
