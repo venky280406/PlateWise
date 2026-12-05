@@ -7,6 +7,8 @@ and rain) and turns the forecast into three plans: **what to cook** (Veg and Non
 It also routes leftovers to their best use and plans event food from real student check-ins.
 
 ## Run
+    URL - https://platewise1.streamlit.app/
+                OR
     pip install -r requirements.txt
     python generate_data.py      # sample data. Skip this if you use your own data
     python train.py
